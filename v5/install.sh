@@ -471,7 +471,7 @@ setup_note "Setup log: $SETUP_LOG"
 set -euo pipefail
 umask 077
 
-release='5.1.5'
+release='5.1.6'
 source_dir=$(cd "$(dirname "$0")" && pwd -P)
 base="https://github.com/sjanizacorp/opengovai/releases/download/v$release"
 setup_parse_install_dir "$@"

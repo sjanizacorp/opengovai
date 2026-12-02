@@ -18,6 +18,9 @@ See the [administrator manual](CLIENT-GUIDE.md) for installation, cloud and VMwa
 1. Open the URL provided by your administrator. Choose company sign-in if your organization uses SSO, or enter your local username and password.
 2. Check your role in the top bar and your business unit at the bottom of the sidebar. If an asset you expect is missing, ask its owner to confirm the unit and asset name.
 3. Open **Overview**. Use the asset inventory, review queue, and findings summaries to locate work. Use the sidebar to open the corresponding screen.
+4. Open your account button in the top bar to see your business unit or choose **Sign out**. Press **Escape** to close it and return focus to the button.
+
+Completed actions appear in a notification stack. Dismiss each notification with its close button. Form errors stay beside the form so you can correct the relevant fields.
 
 ![Overview showing inventory and review summaries](screenshots/workspace-overview.png)
 
@@ -89,7 +92,7 @@ Example evaluation file. Replace the evidence and timestamp with the actual obse
 2. An administrator chooses the required release policy and selects **Save release policy**. An existing policy can also be bound from a verified guided setup.
 3. Read the gate result. Common blockers include a missing review, failed or expired evidence, stale inventory, an unhealthy monitor, and a changed dependency. Correct the listed condition and complete a new review when the gate requires one.
 4. Choose **Run checks** on the asset, or go to **Governance scans** and select the deployment. Click **Run governance scan**. Inspect **Latest result** and compare it with **Scan history**. The scan evaluates the current governance records for the selected version.
-5. If a scan seems to do nothing, confirm that the selected asset is active and your role can run scans, then check for a displayed error or a new entry in **Scan history**. For API or deployment issues, use the [administrator troubleshooting table](CLIENT-GUIDE.md#operate-and-recover).
+5. If a scan seems to do nothing, confirm that the selected asset is active and your role can run scans, then check for a displayed error or a new entry in **Scan history**. For API or deployment issues, use the [administrator troubleshooting table](CLIENT-GUIDE.md#troubleshoot-and-recover).
 
 ![Release policy and current decision in the asset registry](screenshots/release-gate.png)
 

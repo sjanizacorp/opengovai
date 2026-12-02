@@ -4,9 +4,17 @@
 
 OpenGovAI helps organizations decide whether an AI deployment is ready for release and whether it still meets policy after launch. It ties the decision to an exact deployment version, the controls and evidence that apply to it, the people who approved it, and the runtime conditions they rely on. When something changes, operators can identify which release is affected, why it is blocked, and what needs to be reviewed again.
 
-[Download the current client release](https://github.com/sjanizacorp/opengovai/releases/tag/v5.1.5) · [Install and operate](v5/README.md) · [Administration PDF](v5/manuals/OpenGovAI-Administration.pdf) · [Configuration PDF](v5/manuals/OpenGovAI-Configuration.pdf) · [API PDF](v5/manuals/OpenGovAI-API.pdf)
+[Download the current client release](https://github.com/sjanizacorp/opengovai/releases/tag/v5.1.6) · [Install and operate](v5/README.md) · [Administration PDF](v5/manuals/OpenGovAI-Administration.pdf) · [Configuration PDF](v5/manuals/OpenGovAI-Configuration.pdf) · [API PDF](v5/manuals/OpenGovAI-API.pdf)
 
 ![OpenGovAI workspace by Aniza Inc showing active assets, control assessments, findings, and reviews](v5/screenshots/workspace-overview.png)
+
+## Interface update in v5.1.6
+
+The workspace uses a tinted neutral surface, compact bold headings, gray supporting text, and an 8px spacing scale. Shared controls use 8px corners, 1px borders, and subtle shadows. The main action uses the brand color, with secondary actions shown as neutral buttons.
+
+The account button opens an anchored panel with business-unit details and sign-out. Escape closes the panel and returns focus to the button. Completed actions appear in a dismissible notification stack. Form errors remain beside their fields. Menu and notification entrances use a short ease-out animation and respect reduced-motion preferences.
+
+[View the mobile layout](v5/screenshots/workspace-mobile.png) · [View the account panel](v5/screenshots/account-menu.png) · [View deployment setup](v5/screenshots/cloud-provider.png) · [View action notifications](v5/screenshots/action-notifications.png)
 
 ## Contents
 
@@ -208,7 +216,7 @@ For production, verify HTTPS ingress, role and unit isolation, readiness checks,
 
 ## Quick start
 
-Download the [standalone install.sh](https://github.com/sjanizacorp/opengovai/releases/download/v5.1.5/install.sh)
+Download the [standalone install.sh](https://github.com/sjanizacorp/opengovai/releases/download/v5.1.6/install.sh)
 and run `bash install.sh`. Choose **Native** or **Docker Compose** and
 select the installation folder. The installer detects your platform and
 verifies the package it downloads. Each client archive contains the same
@@ -229,8 +237,8 @@ index. Linux requires glibc 2.36 or later.
 
 | System | Apple Silicon or ARM64 | Intel or x86-64 |
 | --- | --- | --- |
-| macOS | [Apple Silicon (M-series)](https://github.com/sjanizacorp/opengovai/releases/download/v5.1.5/opengovai-5.1.5-native-macos-apple-silicon-arm64.tar.gz) | [Intel](https://github.com/sjanizacorp/opengovai/releases/download/v5.1.5/opengovai-5.1.5-native-macos-intel-x86-64.tar.gz) |
-| Linux | [ARM64](https://github.com/sjanizacorp/opengovai/releases/download/v5.1.5/opengovai-5.1.5-native-linux-arm64.tar.gz) | [x86-64](https://github.com/sjanizacorp/opengovai/releases/download/v5.1.5/opengovai-5.1.5-native-linux-x86-64.tar.gz) |
+| macOS | [Apple Silicon (M-series)](https://github.com/sjanizacorp/opengovai/releases/download/v5.1.6/opengovai-5.1.6-native-macos-apple-silicon-arm64.tar.gz) | [Intel](https://github.com/sjanizacorp/opengovai/releases/download/v5.1.6/opengovai-5.1.6-native-macos-intel-x86-64.tar.gz) |
+| Linux | [ARM64](https://github.com/sjanizacorp/opengovai/releases/download/v5.1.6/opengovai-5.1.6-native-linux-arm64.tar.gz) | [x86-64](https://github.com/sjanizacorp/opengovai/releases/download/v5.1.6/opengovai-5.1.6-native-linux-x86-64.tar.gz) |
 
 Run `./install.sh` inside the extracted archive. Setup prints the
 dashboard address and writes `setup.log`. Use `./start.sh`, `./stop.sh`,
@@ -243,8 +251,8 @@ Start Docker with a Linux engine. Use Bash on macOS, Linux, or Windows with WSL 
 
 | Docker engine architecture | One offline client download |
 | --- | --- |
-| x86-64 | [Download x86-64](https://github.com/sjanizacorp/opengovai/releases/download/v5.1.5/opengovai-5.1.5-client-amd64.tar.gz) |
-| ARM64 | [Download ARM64](https://github.com/sjanizacorp/opengovai/releases/download/v5.1.5/opengovai-5.1.5-client-arm64.tar.gz) |
+| x86-64 | [Download x86-64](https://github.com/sjanizacorp/opengovai/releases/download/v5.1.6/opengovai-5.1.6-client-amd64.tar.gz) |
+| ARM64 | [Download ARM64](https://github.com/sjanizacorp/opengovai/releases/download/v5.1.6/opengovai-5.1.6-client-arm64.tar.gz) |
 
 1. Extract the download and run `./install.sh`. Choose the installation folder at the prompt, or pass `--install-dir DIR`. From the expanded v5 deployment directory, run `./install.sh --docker` to detect the Docker engine and fetch its bundle automatically.
 2. Choose the dashboard port and optionally connect a running Ollama, LM Studio, or compatible local model server. Provide the model ID and base URL. Setup tests the connection with a sample policy.
